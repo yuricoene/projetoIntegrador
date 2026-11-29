@@ -1,0 +1,14 @@
+{
+  "name": "mapaseguro-testes-mapa",
+  "private": true,
+  "description": "Testes do mapa estilo Waze do MapaSeguro (Playwright, internet simulada)",
+  "scripts": {
+    "test": "node mapa_test.js",
+    "tiles": "python3 gerar_tiles.py"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0",
+    "maplibre-gl": "5.6.2",
+    "sweetalert2": "11.14.5"
+  }
+}
